@@ -29,7 +29,7 @@
 
 ## 1. Introducción
 
-**Manolo Bar** es una aplicación móvil diseñada para gestionar pedidos en bares y de forma rápida y sencilla. Permite a los camareros:
+**Manolo Bar** es una aplicación móvil diseñada para gestionar pedidos en bares de forma rápida y sencilla. Permite a los camareros:
 
  Crear pedidos asignados a mesas o clientes  
  Seleccionar múltiples productos por pedido  
