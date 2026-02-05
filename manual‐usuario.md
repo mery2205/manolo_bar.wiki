@@ -29,7 +29,7 @@
 
 ## 1. Introducción
 
-**Manolo Bar** es una aplicación móvil diseñada para gestionar pedidos en bares de forma rápida y sencilla. Permite a los camareros:
+**Manolo Bar** es una aplicación móvil diseñada para gestionar pedidos en bares de forma rápida y sencilla. Permite:
 
  Crear pedidos asignados a mesas o clientes  
  Seleccionar múltiples productos por pedido  
@@ -47,10 +47,9 @@ La aplicación está optimizada para uso en entornos de hostelería con una inte
 Al abrir la aplicación verás:
 
 ![Pantalla principal](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura1.png)
+
 - **Lista de pedidos existentes**: Muestra todos los pedidos guardados con su nombre de mesa y total.
 - **Botón +**: Permite crear un nuevo pedido. Al mantener el dedo sobre él, aparece el tooltip *"Crear nuevo pedido"*.
-
->  **Consejo**: Desliza hacia abajo en la lista para actualizarla si otros dispositivos han creado nuevos pedidos.
 
 ---
 
@@ -58,7 +57,7 @@ Al abrir la aplicación verás:
 
 1. Toca el botón **+** en la esquina inferior derecha.
 2. En la pantalla *"Crear Pedido"*:
-   - Escribe el **nombre de la mesa** (ej: "Mesa 3", "Barra", "Para llevar").
+   - Escribe el **nombre de la mesa** (ej: "Mesa 3", "Barra").
    -  **Validación**: Si dejas el campo vacío y pulsas "Añadir productos", aparecerá un mensaje en rojo: *" Escribe el nombre de la mesa primero"*.
 
 ![Crear pedido](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura2.png)
@@ -71,7 +70,7 @@ Al abrir la aplicación verás:
 
 En la pantalla *"Seleccionar Productos"*:
 
-- Marca los productos que el cliente ha pedido (puedes seleccionar varios).
+- Marca los productos que el cliente ha pedido.
 - Los productos disponibles son:
   - Café Bombón - 2.50€
   - Cola - 1.50€
@@ -82,7 +81,7 @@ En la pantalla *"Seleccionar Productos"*:
 
 ![Seleccionar productos](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura3.png)
 
->  **Validación importante**: Si intentas guardar sin seleccionar ningún producto, aparecerá un mensaje naranja: *" Selecciona al menos un producto"*.
+>  **Validación importante**: Si intentas guardar sin seleccionar ningún producto, aparecerá un mensaje naranja: *" Selecciona al menos un producto"* y también hay que añadir como máximo 3 productos para poder guardar el pedido.
 
 ---
 
@@ -91,19 +90,18 @@ En la pantalla *"Seleccionar Productos"*:
 Al pulsar **"Volver al resumen"**:
 
 1. Se guarda automáticamente el pedido.
-2. Aparece un mensaje verde: *"Pedido guardado para [nombre de mesa]"*.
-3. Regresas a la pantalla principal donde verás el nuevo pedido en la lista.
+2. Regresas a la pantalla donde verás el resumen del pedido.
 
 ![Resumen](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura4.png)
 
->  **Consejo**: Cada pedido muestra su total calculado automáticamente (suma de todos los productos seleccionados).
+>  **Consejo**: Cada pedido muestra su total calculado automáticamente.
 
 ---
 
 ## 3. Preguntas frecuentes
 
 ###  ¿Puedo modificar un pedido después de guardarlo?
-No. Por diseño de seguridad en entornos de hostelería, los pedidos una vez guardados no se pueden editar. Si hay un error, créalo de nuevo y elimina el anterior manualmente (funcionalidad futura).
+No. Por diseño de seguridad en entornos de hostelería, los pedidos una vez guardados no se pueden editar. Si hay un error, créalo de nuevo y elimina el anterior manualmente.
 
 ###  ¿Se pierden los pedidos al cerrar la app?
 Sí. Esta versión 1.0 guarda los pedidos solo en memoria temporal. Al reiniciar la app, se restablece la lista (excepto el pedido de ejemplo "Mesa 1"). En futuras versiones se añadirá persistencia con base de datos.
