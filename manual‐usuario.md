@@ -48,7 +48,7 @@ Al abrir la aplicación verás:
 
 ![Pantalla principal](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura1.png)
 - **Lista de pedidos existentes**: Muestra todos los pedidos guardados con su nombre de mesa y total.
-- **Botón + (flotante)**: Permite crear un nuevo pedido. Al mantener el dedo sobre él, aparece el tooltip *"Crear nuevo pedido"*.
+- **Botón +**: Permite crear un nuevo pedido. Al mantener el dedo sobre él, aparece el tooltip *"Crear nuevo pedido"*.
 
 >  **Consejo**: Desliza hacia abajo en la lista para actualizarla si otros dispositivos han creado nuevos pedidos.
 
