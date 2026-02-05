@@ -46,8 +46,7 @@ La aplicación está optimizada para uso en entornos de hostelería con una inte
 
 Al abrir la aplicación verás:
 
-![Pantalla principal](https://via.placeholder.com/300x500?text=Pantalla+Principal) <!-- Reemplaza con screenshot real -->
-
+![Pantalla principal](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura1.png)
 - **Lista de pedidos existentes**: Muestra todos los pedidos guardados con su nombre de mesa y total.
 - **Botón + (flotante)**: Permite crear un nuevo pedido. Al mantener el dedo sobre él, aparece el tooltip *"Crear nuevo pedido"*.
 
@@ -62,7 +61,7 @@ Al abrir la aplicación verás:
    - Escribe el **nombre de la mesa** (ej: "Mesa 3", "Barra", "Para llevar").
    -  **Validación**: Si dejas el campo vacío y pulsas "Añadir productos", aparecerá un mensaje en rojo: *" Escribe el nombre de la mesa primero"*.
 
-![Crear pedido](https://via.placeholder.com/300x500?text=Crear+Pedido) <!-- Reemplaza con screenshot real -->
+![Crear pedido](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura2.png)
 
 3. Toca el botón **"Añadir productos"** (tooltip: *"Elige los productos para este pedido"*).
 
@@ -81,7 +80,7 @@ En la pantalla *"Seleccionar Productos"*:
   - Cerveza - 1.50€
   - Bocadillo - 1.95€
 
-![Seleccionar productos](https://via.placeholder.com/300x500?text=Seleccionar+Productos) <!-- Reemplaza con screenshot real -->
+![Seleccionar productos](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura3.png)
 
 >  **Validación importante**: Si intentas guardar sin seleccionar ningún producto, aparecerá un mensaje naranja: *" Selecciona al menos un producto"*.
 
@@ -95,7 +94,7 @@ Al pulsar **"Volver al resumen"**:
 2. Aparece un mensaje verde: *"Pedido guardado para [nombre de mesa]"*.
 3. Regresas a la pantalla principal donde verás el nuevo pedido en la lista.
 
-![Resumen](https://via.placeholder.com/300x500?text=Resumen+Pedido) <!-- Reemplaza con screenshot real -->
+![Resumen](https://raw.githubusercontent.com/mery2205/manolo_bar/main/screenshots/captura4.png)
 
 >  **Consejo**: Cada pedido muestra su total calculado automáticamente (suma de todos los productos seleccionados).
 
